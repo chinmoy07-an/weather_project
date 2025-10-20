@@ -42,6 +42,6 @@ def load_to_postgres(csv_path):
 
 if __name__ == "__main__":
     csv_path = os.path.expanduser(
-        f"~/airflow_projects/destination/cleaned_weather_20251016_2216.csv")  # Example cleaned file path
+        f"~/airflow_projects/destination/cleaned_weather_20251020_1806.csv")  # Example cleaned file path
     print("Loading data to PostgreSQL...")
     load_to_postgres(csv_path)

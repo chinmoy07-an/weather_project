@@ -51,7 +51,7 @@ def save_to_dest(cleaned_path):
 
 if __name__ == "__main__":
     # For testing the script independently
-    test_raw_file = os.path.expanduser(f"~/airflow_projects/output/raw_weather_20251016_2216.json") # Example raw file path
+    test_raw_file = os.path.expanduser(f"~/airflow_projects/output/raw_weather_20251020_1806.json") # Example raw file path
     print("Cleaning data...")
     cleaned_file = clean_data(test_raw_file)
     print("Data cleaned.")
